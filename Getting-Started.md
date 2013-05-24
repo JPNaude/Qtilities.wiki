@@ -1,8 +1,8 @@
 This page will you to get started when using Qtilities for the first time. 
 
 The following topics are covered:
-* [Getting and Building Qtilities](http://github.com/JPNaude/Qtilities/wiki/#getting-and-building-qtilities)
-* [Supported & Tested Environments](http://github.com/JPNaude/Qtilities/wiki/#supported--tested-environments)
+* [Getting and Building Qtilities](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#getting-and-building-qtilities)
+* [Supported & Tested Environments](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#supported--tested-environments)
 
 ###Getting and Building Qtilities###
 
