@@ -48,15 +48,15 @@ Qtiliites can be build against a few other libraries to extend its functionality
 1. Get the source code from GitHub. Run the following command: *git clone git://github.com/JPNaude/Qtilities.git qtilities*
 + Open the Qtilities.pro file in QtCreator located in the src folder.
 + Check your project paths:
-   * Open the "Dependencies.pri" file located in the src folder and check that the paths are set up correctly.
-   QTILITIES_DEPENDENCIES should point to [YOUR_LIB_PATH]. Most probably "$$PWD/../../../".
-+. Set up Qtilities build options
-   * If the dependencies was build correctly as described above, open the "Dependencies.pri" file located in the src folder.
+   * Open the "Dependencies.pri" file located in the /src folder and check that the paths are set up correctly.
+      * QTILITIES_DEPENDENCIES should point to [YOUR_LIB_PATH]. Most probably *"$$PWD/../../../"*.
++ Set up Qtilities build options
+   * If the dependencies were build correctly as described above, open the "Dependencies.pri" file located in the /src folder.
    * Uncomment the following lines if they are not already commented out.
-      DEFINES += QTILITIES_PROPERTY_BROWSER
-      DEFINES += QTILITIES_CONAN
+      * DEFINES += QTILITIES_PROPERTY_BROWSER
+      * DEFINES += QTILITIES_CONAN
 + To build the Qtilities Examples and Plugins the following must be done:
-   * Using Qt Creator open the 2 pro files in the "src/Examples" and "src/Plugins" folders.
+   * Using Qt Creator open the 2 pro files in the */src/Examples* and *src/Plugins* folders.
    * Go to the Project mode and click on the QtilitiesPlugins tab at the top.
    * Click on the Dependencies tab just underneath.
    * Make sure that "Qtilities" is checked in the Dependencies window.
