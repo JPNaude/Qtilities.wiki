@@ -4,17 +4,17 @@ The following topics are covered:
 * [Supported & Tested Environments](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#supported--tested-environments)
 * [Getting and Building Qtilities](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#getting-and-building-qtilities)
 
-###Supported & Tested Environments###
+##Supported & Tested Environments##
 Qtilities is supported on the following:
 * **Qt Versions:** 4.7 onwards
 * **Operations Systems:** Windows XP, Windows 7 and Linux
 * **Compilers:** Mingw32, gcc, MS Visual Studio 2010
 
-###Getting and Building Qtilities###
+##Getting and Building Qtilities##
 
 To start, create a folder that will contain all the libraries used. This location will be referred to as [YOUR_LIB_PATH]. It is assumed that the Qt SDK is installed as well as git (see Required Software).
 
-####Required Software####
+###Required Software###
 
 **Qt & Qt Creator**
 
