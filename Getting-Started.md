@@ -2,8 +2,8 @@
 
 Detailed instructions on how to build Qtilities can be found on the following pages:
 * [Building Qtilities on Linux](http://github.com/JPNaude/Qtilities/wiki/Building-Qtilities-on-Linux)
-* [Building Qtilities on Linux](http://github.com/JPNaude/Qtilities/wiki/Building-Qtilities-on-Windows)
-* [Building Qtilities on Linux](http://github.com/JPNaude/Qtilities/wiki/Building-Qtilities-on-Mac)
+* [Building Qtilities on Windows](http://github.com/JPNaude/Qtilities/wiki/Building-Qtilities-on-Windows)
+* [Building Qtilities on Mac](http://github.com/JPNaude/Qtilities/wiki/Building-Qtilities-on-Mac)
 
 If you want to build your own Qt Assistant documentation file for Qtilities, please see [Creating Qt Assistant help file for the Qtilities documentation](http://github.com/JPNaude/Qtilities/wiki/Creating-Qt-Assistant-help-file-for-the-Qtilities-documentation).
 
