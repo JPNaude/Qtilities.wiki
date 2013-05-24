@@ -12,10 +12,6 @@ Qtilities is supported on the following:
 
 ###Getting and Building Qtilities###
 
-This section provides detailed instruction to you new users build Qtilities.
-
-If you want to build your own Qt Assistant documentation file for Qtilities, please see [Creating Qt Assistant help file for the Qtilities documentation](http://github.com/JPNaude/Qtilities/wiki/Creating-Qt-Assistant-help-file-for-the-Qtilities-documentation).
-
 To start, create a folder that will contain all the libraries used. This location will be referred to as [YOUR_LIB_PATH]. It is assumed that the Qt SDK is installed as well as git (see Required Software).
 
 ####Required Software####
