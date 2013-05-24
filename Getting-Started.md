@@ -1,4 +1,4 @@
-This page will you to get started when using Qtilities for the first time. 
+This page will help you to get started when using Qtilities for the first time. 
 
 The following topics are covered:
 * [Supported & Tested Environments](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#supported--tested-environments)
