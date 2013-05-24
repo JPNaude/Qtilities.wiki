@@ -1,8 +1,14 @@
 This page will you to get started when using Qtilities for the first time. 
 
 The following topics are covered:
-* [Getting and Building Qtilities](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#getting-and-building-qtilities)
 * [Supported & Tested Environments](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#supported--tested-environments)
+* [Getting and Building Qtilities](https://github.com/JPNaude/Qtilities/wiki/Getting-Started#getting-and-building-qtilities)
+
+###Supported & Tested Environments###
+Qtilities is supported on the following:
+* **Qt Versions:** 4.7 onwards
+* **Operations Systems:** Windows XP, Windows 7 and Linux
+* **Compilers:** Mingw32, gcc, MS Visual Studio 2010
 
 ###Getting and Building Qtilities###
 
@@ -88,9 +94,3 @@ Qtilities will not be able to run if the following steps are not followed. The l
 All library file names, and the names of all example projects has the *QTILITIES_FILE_VER* variable appended to it. The format is as follows: *-0.1.b1*, meaning major version 0, minor version 1, beta version 1. Alpha versions will have an *a* character appended in the place of the *b*.
 
 When you build the libraries in debug mode, a small letter *d* character is appended to all library names. In release mode this character is removed
-
-###Supported & Tested Environments###
-Qtilities is supported on the following:
-* **Qt Versions:** 4.7 onwards
-* **Operations Systems:** Windows XP, Windows 7 and Linux
-* **Compilers:** Mingw32, gcc, MS Visual Studio 2010
