@@ -81,7 +81,7 @@ Qtiliites can be build against a few other libraries to extend its functionality
 ###System Specific Instructions###
 ####Linux & Mac####
 
-Qtilities will not be able to run if the following steps are not followed. The libraries created by the dependencies as well as Qtilities must be in your Windows PATH.
+Qtilities will not be able to run if the following steps are not followed. 
 
 1. Create new file in /etc/ld.so.conf.d/. For example Qtilities.conf. One can be made for all of the shared libraries grouped together or one can be made for each shared library seperately.
 + Edit the *.conf file and add all paths to shared libraries to the file, including the dependencies. The following should be added:
